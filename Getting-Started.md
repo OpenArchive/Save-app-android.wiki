@@ -2,7 +2,7 @@
 
 To get started, simply follow these three easy steps!
 
-# Step One: Download Save
+# Step 1: Download Save
 You can download the Save app either from [Google Playstore](https://play.google.com/store/apps/details?id=net.opendasharchive.openarchive.release&hl=en) for Android or from Apple's [Appstore](https://apps.apple.com/us/app/save-by-openarchive/id1462212414) for iOS devices.
 
 Alternatively, you can get the latest released installable files directly from GitHub. 
@@ -11,10 +11,10 @@ For Android, you can get the latest release version from [<img alt="Latest andro
 
 For iOS, you can get the latest release version from [<img alt="Latest iOS release version on GitHub" src="https://img.shields.io/github/v/tag/OpenArchive/Save-app-ios">](https://github.com/OpenArchive/Save-app-ios/releases/latest)
 
-# Step Two: Enhance the Privacy of Save
+# Step 2: Enhance the Privacy of Save
 Maximize the effects of Save’s privacy-enhancing features by downloading [Orbot: Tor for Android](https://play.google.com/store/apps/details?id=org.torproject.android) or [Onion Browser](https://apps.apple.com/us/app/onion-browser/id519296448) for iOS.
 
-# Step Three: Watch the video tutorials
+# Step 3: Watch the video tutorials
 Watch our video tutorials and follow along on your phone to start using Save for your secure documentation needs.
 
-[![How to set up and use Save by OpenArchive for iOS](https://yt-embed.herokuapp.com/embed?v=dOG0_4wVgT8/0.jpg)](https://youtu.be/dOG0_4wVgT8 "How to set up and use Save by OpenArchive for iOS")
+[![How to set up and use Save by OpenArchive for iOS](https://yt-embed.herokuapp.com/embed?v=dOG0_4wVgT8)](https://youtu.be/dOG0_4wVgT8 "How to set up and use Save by OpenArchive for iOS")
