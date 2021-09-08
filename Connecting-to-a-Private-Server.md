@@ -1,0 +1,1 @@
+With Save, you can decide where to securely store your uploads by either connecting to a private server that you have access to, uploading to the [Internet Archive](https://archive.org), or to Dropbox.
