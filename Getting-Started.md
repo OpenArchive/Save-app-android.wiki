@@ -9,4 +9,4 @@ Alternatively, you can get the latest released installable files directly from G
 
 For Android, you can get the latest release version from [<img alt="Latest android release version on GitHub" src="https://img.shields.io/github/v/release/OpenArchive/Save-app-android?style=for-the-badge">](https://github.com/OpenArchive/Save-app-android/releases/latest)
 
-For iOS, you can get the latest release version from [<img alt="Latest iOS release version on GitHub" src="https://img.shields.io/github/v/tag/OpenArchive/Save-app-ios?style=for-the-badge">](https://github.com/OpenArchive/Save-app-ios/releases/latest)
+For iOS, you can get the latest release version from [<img alt="Latest iOS release version on GitHub" src="https://img.shields.io/github/v/tag/OpenArchive/Save-app-ios">](https://github.com/OpenArchive/Save-app-ios/releases/latest)
